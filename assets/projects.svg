@@ -1,0 +1,61 @@
+<svg width="860" height="360" viewBox="0 0 860 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="858" height="358" rx="18" fill="#0b111e" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="30" y="32" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="1.5">PROJECTS LIST</text>
+  <text x="830" y="32" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" text-anchor="end">4 projects</text>
+  <g>
+    <rect x="28" y="54" width="392" height="132" rx="14" fill="#0d1525" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="46" y="76" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• Sentiment-Analysis</text>
+    <text x="46" y="98" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Sentiment-Analysis</text>
+    <text x="46" y="117" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">An advanced, multi-modal sentiment analysis pl</text>
+    <text x="46" y="128" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">atform capable of processing text, ...</text>
+    <rect x="46" y="132" width="126" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="109.2" y="144" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">emotion-detection</text>
+    <rect x="178.5" y="132" width="100" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="228.8" y="144" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">multimodal-ai</text>
+    <text x="46" y="170" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ 2 • Python</text>
+    <circle cx="382" cy="120" r="18" stroke="#1e293b" stroke-width="4" fill="none"/>
+    <circle cx="382" cy="120" r="18" stroke="#3572A5" stroke-width="4" fill="none" stroke-dasharray="113.1" stroke-dashoffset="0.0" stroke-linecap="round" transform="rotate(-90 382 120)"/>
+    <text x="382" y="124" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" font-weight="700" text-anchor="middle">100%</text>
+  </g>
+  <g>
+    <rect x="440" y="54" width="392" height="132" rx="14" fill="#0d1525" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="458" y="76" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• Vanguard</text>
+    <text x="458" y="98" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Vanguard</text>
+    <text x="458" y="117" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">A lightweight, locally-hosted AIP - built for </text>
+    <text x="458" y="128" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Cybersecurity Log Analysis and Thre...</text>
+    <rect x="458" y="132" width="81" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="498.5" y="144" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">javascript</text>
+    <text x="458" y="170" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ 1 • JavaScript</text>
+    <circle cx="794" cy="120" r="18" stroke="#1e293b" stroke-width="4" fill="none"/>
+    <circle cx="794" cy="120" r="18" stroke="#f1e05a" stroke-width="4" fill="none" stroke-dasharray="113.1" stroke-dashoffset="31.7" stroke-linecap="round" transform="rotate(-90 794 120)"/>
+    <text x="794" y="124" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" font-weight="700" text-anchor="middle">72%</text>
+  </g>
+  <g>
+    <rect x="28" y="202" width="392" height="132" rx="14" fill="#0d1525" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="46" y="224" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• CodeGraph</text>
+    <text x="46" y="246" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">CodeGraph</text>
+    <text x="46" y="265" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">An Autonomous AI DevOps Agent that scans local</text>
+    <text x="46" y="276" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11"> Python codebases, builds interacti...</text>
+    <rect x="46" y="280" width="68" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="80.0" y="292" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">ai-agent</text>
+    <rect x="120.0" y="280" width="88" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="163.8" y="292" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">ast-parsing</text>
+    <text x="46" y="318" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ 1 • JavaScript</text>
+    <circle cx="382" cy="268" r="18" stroke="#1e293b" stroke-width="4" fill="none"/>
+    <circle cx="382" cy="268" r="18" stroke="#f1e05a" stroke-width="4" fill="none" stroke-dasharray="113.1" stroke-dashoffset="64.5" stroke-linecap="round" transform="rotate(-90 382 268)"/>
+    <text x="382" y="272" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" font-weight="700" text-anchor="middle">43%</text>
+  </g>
+  <g>
+    <rect x="440" y="202" width="392" height="132" rx="14" fill="#0d1525" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="458" y="224" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• Dhy4n-117</text>
+    <text x="458" y="246" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Dhy4n-117</text>
+    <text x="458" y="265" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Built and maintained on GitHub.</text>
+    <text x="458" y="276" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11"></text>
+    <rect x="458" y="280" width="55" height="18" rx="9" fill="#0f2942" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="485.5" y="292" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" text-anchor="middle">python</text>
+    <text x="458" y="318" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ 0 • Python</text>
+    <circle cx="794" cy="268" r="18" stroke="#1e293b" stroke-width="4" fill="none"/>
+    <circle cx="794" cy="268" r="18" stroke="#3572A5" stroke-width="4" fill="none" stroke-dasharray="113.1" stroke-dashoffset="0.0" stroke-linecap="round" transform="rotate(-90 794 268)"/>
+    <text x="794" y="272" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5" font-weight="700" text-anchor="middle">100%</text>
+  </g>
+</svg>
