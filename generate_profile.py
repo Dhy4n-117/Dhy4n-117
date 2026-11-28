@@ -239,7 +239,7 @@ def build_space_shooter_svg(weeks: list[dict]) -> str:
         ship_x_vals.extend([f"{tx:.1f}", f"{tx:.1f}"])
         key_times.extend([f"{t_start:.3f}", f"{t_arrive:.3f}"])
 
-        # Laser shot traveling from ship (y=162) up to target cell (ty)
+        # Laser shot traveling from ship (y=156) up to target cell (ty)
         laser_anims.append(
             f"""
             <rect x="{tx - 1.5:.1f}" y="156" width="3" height="12" rx="1.5" fill="#38bdf8" opacity="0">
@@ -360,16 +360,18 @@ def build_projects_svg(repos: list[dict]) -> str:
             tx += tw + 6
 
         stars = repo.get("stargazerCount", 0)
+        sub_name = esc(repo["name"][:28])
+        lang_name = esc(top_lang["name"])
 
         cards_svg.append(f"""
         <g>
           <rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="14" fill="#0d1525" stroke="#1e293b" stroke-width="1.2"/>
-          <text x="{x + 18}" y="{y + 22}" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• {esc(repo['name'][:28])}</text>
+          <text x="{x + 18}" y="{y + 22}" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">• {sub_name}</text>
           <text x="{x + 18}" y="{y + 44}" fill="#f1f5f9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">{esc(name)}</text>
           <text x="{x + 18}" y="{y + 63}" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">{esc(desc[:46])}</text>
           <text x="{x + 18}" y="{y + 74}" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11">{esc(desc[46:])}</text>
           {topic_pills}
-          <text x="{x + 18}" y="{y + 116}" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ {stars}  •  {esc(top_lang['name'])}</text>
+          <text x="{x + 18}" y="{y + 116}" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="9.5">★ {stars} • {lang_name}</text>
 
           <!-- Radial percentage ring -->
           <circle cx="{x + card_w - 38}" cy="{y + 66}" r="{radius}" stroke="#1e293b" stroke-width="4" fill="none"/>
